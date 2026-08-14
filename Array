@@ -1,9 +1,14 @@
 import numpy as np
 
+# Create a 1D NumPy array
 arr_1d = np.array([1, 2, 3, 4])
+
+# Create a 2D array (Matrix)
 matrix = np.array([[1, 2], [3, 4]])
 
+# Perform element-wise math instantly
 result = arr_1d * 2
+print(result) 
 
-print(result)  
-print(matrix.shape)  
+# Get structural info
+print(matrix.shape)
